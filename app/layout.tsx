@@ -1,9 +1,25 @@
-import type { Metadata } from "next";
-import "./globals.css";
-export const metadata: Metadata = {
-  title: "The Betting Lab | Your Sports Command Center",
-  description: "Your games, your providers, your research and your bet tracker in one personal sports command center."
-};
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body>{children}</body></html>;
+{
+  "name": "the-betting-lab",
+  "version": "0.2.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "15.5.31",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "15.5.31",
+    "typescript": "^5"
+  }
 }
